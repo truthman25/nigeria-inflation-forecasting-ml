@@ -1,10 +1,13 @@
 # Nigeria Inflation Forecasting 2.0: Econometric & Machine Learning Multivariate Forecasting Platform
 
+[![Live App v2.0](https://img.shields.io/badge/Live%20Interactive%20App%20(v2.0)-Posit%20Connect%20Cloud-0F766E?logo=posit&logoColor=white)](https://01a2bb9b-269b-ed53-6c9e-a9ac00faaf4e.share.connect.posit.cloud/)
 [![R](https://img.shields.io/badge/R-4.5.0-276DC3?logo=r&logoColor=white)](https://www.r-project.org/)
 [![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Shiny](https://img.shields.io/badge/Interactive%20Platform-R%20Shiny%20%2B%20bslib%20%2B%20Plotly-0F766E)](https://shiny.posit.co/)
 [![Original Paper DOI](https://img.shields.io/badge/Original%20Paper%20DOI-10.62054%2Fijdm%2F0204.04-0F766E)](https://doi.org/10.62054/ijdm/0204.04)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+**Live Interactive Platform (v2.0):** [https://01a2bb9b-269b-ed53-6c9e-a9ac00faaf4e.share.connect.posit.cloud/](https://01a2bb9b-269b-ed53-6c9e-a9ac00faaf4e.share.connect.posit.cloud/)
 
 > **Research Title:** *Nigeria Inflation Forecasting 2.0: A Comparative Evaluation of Econometric and Machine Learning Models for Multivariate Inflation Forecasting in Nigeria.*
 >

@@ -817,7 +817,9 @@ ui <- bslib::page_navbar(
             tags$li(tags$strong("Original Live Shiny App (v1.0): "),
                     tags$a(href = "https://habeebabdulrahman-nigeria-inflation-forecasting.share.connect.posit.cloud/", target = "_blank", "Posit Connect Cloud (v1.0)")),
             tags$li(tags$strong("Extended Research Repository (v2.0): "),
-                    tags$code("nigeria-inflation-forecasting-ml"))
+                    tags$a(href = "https://github.com/truthman25/nigeria-inflation-forecasting-ml", target = "_blank", "github.com/truthman25/nigeria-inflation-forecasting-ml")),
+            tags$li(tags$strong("Live Interactive Platform (v2.0): "),
+                    tags$a(href = "https://01a2bb9b-269b-ed53-6c9e-a9ac00faaf4e.share.connect.posit.cloud/", target = "_blank", "Posit Connect Cloud (v2.0)"))
           )
         )
       ),
