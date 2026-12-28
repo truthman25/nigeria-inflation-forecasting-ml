@@ -1,0 +1,11 @@
+Test,Null_Hypothesis,Test_Statistic,Crit_10pct,Crit_5pct,Crit_1pct,Reject_5pct
+Trace,r <= 1 |,63.157,49.65,53.12,60.16,TRUE
+Trace,r <= 2 |,29.009,32,34.91,41.07,FALSE
+Trace,r <= 3 |,15.353,17.85,19.96,24.6,FALSE
+Trace,r <= 4 |,4.397,7.52,9.24,12.97,FALSE
+Trace,r = 0  |,121.564,71.86,76.07,84.45,TRUE
+Max-Eigenvalue,r <= 1 |,34.147,25.56,28.14,33.24,TRUE
+Max-Eigenvalue,r <= 2 |,13.657,19.77,22,26.81,FALSE
+Max-Eigenvalue,r <= 3 |,10.956,13.75,15.67,20.2,FALSE
+Max-Eigenvalue,r <= 4 |,4.397,7.52,9.24,12.97,FALSE
+Max-Eigenvalue,r = 0  |,58.408,31.66,34.4,39.79,TRUE

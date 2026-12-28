@@ -1,0 +1,451 @@
+Model,Horizon,Feature,Grid_Value,Partial_Dependence_Delta
+XGBoost,12,inf_lag0,8.0,1.2374
+XGBoost,12,inf_lag0,8.4424,1.2374
+XGBoost,12,inf_lag0,8.8848,1.262
+XGBoost,12,inf_lag0,9.3272,1.2689
+XGBoost,12,inf_lag0,9.7697,1.2689
+XGBoost,12,inf_lag0,10.2121,1.2689
+XGBoost,12,inf_lag0,10.6545,1.2689
+XGBoost,12,inf_lag0,11.0969,1.147
+XGBoost,12,inf_lag0,11.5393,1.0787
+XGBoost,12,inf_lag0,11.9818,1.0787
+XGBoost,12,inf_lag0,12.4242,1.0787
+XGBoost,12,inf_lag0,12.8666,1.069
+XGBoost,12,inf_lag0,13.309,1.069
+XGBoost,12,inf_lag0,13.7514,1.069
+XGBoost,12,inf_lag0,14.1938,1.069
+XGBoost,12,inf_lag0,14.6363,1.069
+XGBoost,12,inf_lag0,15.0787,1.069
+XGBoost,12,inf_lag0,15.5211,1.069
+XGBoost,12,inf_lag0,15.9635,1.069
+XGBoost,12,inf_lag0,16.4059,1.069
+XGBoost,12,inf_lag0,16.8483,1.069
+XGBoost,12,inf_lag0,17.2908,1.069
+XGBoost,12,inf_lag0,17.7332,1.069
+XGBoost,12,inf_lag0,18.1756,1.069
+XGBoost,12,inf_lag0,18.618,1.069
+XGBoost,12,inf_mom_diff1,-0.8615,1.1277
+XGBoost,12,inf_mom_diff1,-0.7878,1.1277
+XGBoost,12,inf_mom_diff1,-0.7141,1.1277
+XGBoost,12,inf_mom_diff1,-0.6404,1.1277
+XGBoost,12,inf_mom_diff1,-0.5667,1.1277
+XGBoost,12,inf_mom_diff1,-0.493,1.1277
+XGBoost,12,inf_mom_diff1,-0.4192,1.1277
+XGBoost,12,inf_mom_diff1,-0.3455,1.1277
+XGBoost,12,inf_mom_diff1,-0.2718,1.1277
+XGBoost,12,inf_mom_diff1,-0.1981,1.1277
+XGBoost,12,inf_mom_diff1,-0.1244,1.1277
+XGBoost,12,inf_mom_diff1,-0.0507,1.1277
+XGBoost,12,inf_mom_diff1,0.023,1.1277
+XGBoost,12,inf_mom_diff1,0.0967,1.1277
+XGBoost,12,inf_mom_diff1,0.1704,1.1277
+XGBoost,12,inf_mom_diff1,0.2441,1.1277
+XGBoost,12,inf_mom_diff1,0.3178,1.1277
+XGBoost,12,inf_mom_diff1,0.3915,1.1277
+XGBoost,12,inf_mom_diff1,0.4653,1.1277
+XGBoost,12,inf_mom_diff1,0.539,1.1277
+XGBoost,12,inf_mom_diff1,0.6127,1.1277
+XGBoost,12,inf_mom_diff1,0.6864,1.1277
+XGBoost,12,inf_mom_diff1,0.7601,1.1277
+XGBoost,12,inf_mom_diff1,0.8338,1.1277
+XGBoost,12,inf_mom_diff1,0.9075,1.1277
+XGBoost,12,fx_yoy_pct,-0.0942,0.9771
+XGBoost,12,fx_yoy_pct,2.2047,1.2024
+XGBoost,12,fx_yoy_pct,4.5036,1.2024
+XGBoost,12,fx_yoy_pct,6.8024,1.241
+XGBoost,12,fx_yoy_pct,9.1013,1.241
+XGBoost,12,fx_yoy_pct,11.4001,1.241
+XGBoost,12,fx_yoy_pct,13.699,1.241
+XGBoost,12,fx_yoy_pct,15.9978,1.241
+XGBoost,12,fx_yoy_pct,18.2967,1.241
+XGBoost,12,fx_yoy_pct,20.5956,1.241
+XGBoost,12,fx_yoy_pct,22.8944,1.241
+XGBoost,12,fx_yoy_pct,25.1933,1.241
+XGBoost,12,fx_yoy_pct,27.4921,1.241
+XGBoost,12,fx_yoy_pct,29.791,1.241
+XGBoost,12,fx_yoy_pct,32.0898,1.241
+XGBoost,12,fx_yoy_pct,34.3887,1.241
+XGBoost,12,fx_yoy_pct,36.6876,1.241
+XGBoost,12,fx_yoy_pct,38.9864,1.241
+XGBoost,12,fx_yoy_pct,41.2853,1.241
+XGBoost,12,fx_yoy_pct,43.5841,1.241
+XGBoost,12,fx_yoy_pct,45.883,1.241
+XGBoost,12,fx_yoy_pct,48.1818,1.241
+XGBoost,12,fx_yoy_pct,50.4807,1.241
+XGBoost,12,fx_yoy_pct,52.7796,1.241
+XGBoost,12,fx_yoy_pct,55.0784,1.241
+XGBoost,12,fx_mom_pct,-0.1639,1.1206
+XGBoost,12,fx_mom_pct,0.0635,1.1206
+XGBoost,12,fx_mom_pct,0.2908,1.1206
+XGBoost,12,fx_mom_pct,0.5181,1.1665
+XGBoost,12,fx_mom_pct,0.7455,1.1665
+XGBoost,12,fx_mom_pct,0.9728,1.1665
+XGBoost,12,fx_mom_pct,1.2001,1.1665
+XGBoost,12,fx_mom_pct,1.4275,1.1665
+XGBoost,12,fx_mom_pct,1.6548,1.1665
+XGBoost,12,fx_mom_pct,1.8821,1.1665
+XGBoost,12,fx_mom_pct,2.1095,1.1665
+XGBoost,12,fx_mom_pct,2.3368,1.1665
+XGBoost,12,fx_mom_pct,2.5642,1.1665
+XGBoost,12,fx_mom_pct,2.7915,1.1665
+XGBoost,12,fx_mom_pct,3.0188,1.1665
+XGBoost,12,fx_mom_pct,3.2462,1.1665
+XGBoost,12,fx_mom_pct,3.4735,1.1665
+XGBoost,12,fx_mom_pct,3.7008,1.1665
+XGBoost,12,fx_mom_pct,3.9282,1.1665
+XGBoost,12,fx_mom_pct,4.1555,1.1665
+XGBoost,12,fx_mom_pct,4.3828,1.1665
+XGBoost,12,fx_mom_pct,4.6102,1.1665
+XGBoost,12,fx_mom_pct,4.8375,1.1665
+XGBoost,12,fx_mom_pct,5.0648,1.1665
+XGBoost,12,fx_mom_pct,5.2922,1.1665
+XGBoost,12,m2_yoy_pct,-0.3507,1.1695
+XGBoost,12,m2_yoy_pct,0.7809,1.1695
+XGBoost,12,m2_yoy_pct,1.9125,1.1695
+XGBoost,12,m2_yoy_pct,3.0441,1.1695
+XGBoost,12,m2_yoy_pct,4.1757,1.1695
+XGBoost,12,m2_yoy_pct,5.3072,1.1695
+XGBoost,12,m2_yoy_pct,6.4388,1.1695
+XGBoost,12,m2_yoy_pct,7.5704,1.1695
+XGBoost,12,m2_yoy_pct,8.702,1.1695
+XGBoost,12,m2_yoy_pct,9.8336,1.1392
+XGBoost,12,m2_yoy_pct,10.9652,1.1392
+XGBoost,12,m2_yoy_pct,12.0968,1.1392
+XGBoost,12,m2_yoy_pct,13.2284,1.1392
+XGBoost,12,m2_yoy_pct,14.36,1.1392
+XGBoost,12,m2_yoy_pct,15.4916,1.1392
+XGBoost,12,m2_yoy_pct,16.6232,1.1196
+XGBoost,12,m2_yoy_pct,17.7548,1.1196
+XGBoost,12,m2_yoy_pct,18.8863,1.0387
+XGBoost,12,m2_yoy_pct,20.0179,1.0387
+XGBoost,12,m2_yoy_pct,21.1495,1.0387
+XGBoost,12,m2_yoy_pct,22.2811,1.0387
+XGBoost,12,m2_yoy_pct,23.4127,1.0387
+XGBoost,12,m2_yoy_pct,24.5443,1.0387
+XGBoost,12,m2_yoy_pct,25.6759,1.0387
+XGBoost,12,m2_yoy_pct,26.8075,1.0387
+XGBoost,12,mpr_pct,11.425,1.1277
+XGBoost,12,mpr_pct,11.5323,1.1277
+XGBoost,12,mpr_pct,11.6396,1.1277
+XGBoost,12,mpr_pct,11.7469,1.1277
+XGBoost,12,mpr_pct,11.8542,1.1277
+XGBoost,12,mpr_pct,11.9615,1.1277
+XGBoost,12,mpr_pct,12.0688,1.1277
+XGBoost,12,mpr_pct,12.176,1.1277
+XGBoost,12,mpr_pct,12.2833,1.1277
+XGBoost,12,mpr_pct,12.3906,1.1277
+XGBoost,12,mpr_pct,12.4979,1.1277
+XGBoost,12,mpr_pct,12.6052,1.1277
+XGBoost,12,mpr_pct,12.7125,1.1277
+XGBoost,12,mpr_pct,12.8198,1.1277
+XGBoost,12,mpr_pct,12.9271,1.1277
+XGBoost,12,mpr_pct,13.0344,1.1277
+XGBoost,12,mpr_pct,13.1417,1.1277
+XGBoost,12,mpr_pct,13.249,1.1277
+XGBoost,12,mpr_pct,13.3562,1.1277
+XGBoost,12,mpr_pct,13.4635,1.1277
+XGBoost,12,mpr_pct,13.5708,1.1277
+XGBoost,12,mpr_pct,13.6781,1.1277
+XGBoost,12,mpr_pct,13.7854,1.1277
+XGBoost,12,mpr_pct,13.8927,1.1277
+XGBoost,12,mpr_pct,14.0,1.1277
+XGBoost,12,real_mpr_proxy,-5.6685,0.944
+XGBoost,12,real_mpr_proxy,-5.2567,0.944
+XGBoost,12,real_mpr_proxy,-4.8449,0.944
+XGBoost,12,real_mpr_proxy,-4.4331,0.944
+XGBoost,12,real_mpr_proxy,-4.0212,0.944
+XGBoost,12,real_mpr_proxy,-3.6094,0.9109
+XGBoost,12,real_mpr_proxy,-3.1976,0.9109
+XGBoost,12,real_mpr_proxy,-2.7858,0.9109
+XGBoost,12,real_mpr_proxy,-2.374,0.9109
+XGBoost,12,real_mpr_proxy,-1.9622,0.9109
+XGBoost,12,real_mpr_proxy,-1.5504,0.9109
+XGBoost,12,real_mpr_proxy,-1.1386,0.9109
+XGBoost,12,real_mpr_proxy,-0.7267,0.9109
+XGBoost,12,real_mpr_proxy,-0.3149,0.9109
+XGBoost,12,real_mpr_proxy,0.0969,0.9109
+XGBoost,12,real_mpr_proxy,0.5087,0.9109
+XGBoost,12,real_mpr_proxy,0.9205,0.9304
+XGBoost,12,real_mpr_proxy,1.3323,1.4034
+XGBoost,12,real_mpr_proxy,1.7441,1.4034
+XGBoost,12,real_mpr_proxy,2.1559,1.4034
+XGBoost,12,real_mpr_proxy,2.5678,1.4034
+XGBoost,12,real_mpr_proxy,2.9796,1.4034
+XGBoost,12,real_mpr_proxy,3.3914,1.4034
+XGBoost,12,real_mpr_proxy,3.8032,1.4034
+XGBoost,12,real_mpr_proxy,4.215,1.4034
+XGBoost,12,oil_yoy_pct,-48.0303,2.1634
+XGBoost,12,oil_yoy_pct,-42.5992,2.1634
+XGBoost,12,oil_yoy_pct,-37.1682,2.1023
+XGBoost,12,oil_yoy_pct,-31.7371,0.8939
+XGBoost,12,oil_yoy_pct,-26.3061,0.8939
+XGBoost,12,oil_yoy_pct,-20.875,0.8939
+XGBoost,12,oil_yoy_pct,-15.4439,0.8939
+XGBoost,12,oil_yoy_pct,-10.0129,0.8939
+XGBoost,12,oil_yoy_pct,-4.5818,0.8939
+XGBoost,12,oil_yoy_pct,0.8492,0.8939
+XGBoost,12,oil_yoy_pct,6.2803,0.8939
+XGBoost,12,oil_yoy_pct,11.7113,0.8939
+XGBoost,12,oil_yoy_pct,17.1424,0.8939
+XGBoost,12,oil_yoy_pct,22.5734,0.8939
+XGBoost,12,oil_yoy_pct,28.0045,0.8939
+XGBoost,12,oil_yoy_pct,33.4355,0.8939
+XGBoost,12,oil_yoy_pct,38.8666,0.8939
+XGBoost,12,oil_yoy_pct,44.2976,0.8939
+XGBoost,12,oil_yoy_pct,49.7287,0.8939
+XGBoost,12,oil_yoy_pct,55.1597,0.8939
+XGBoost,12,oil_yoy_pct,60.5908,0.8939
+XGBoost,12,oil_yoy_pct,66.0218,0.8939
+XGBoost,12,oil_yoy_pct,71.4529,0.8939
+XGBoost,12,oil_yoy_pct,76.8839,0.8939
+XGBoost,12,oil_yoy_pct,82.315,0.8939
+XGBoost,12,reserves_usd_bn,26.6361,1.0871
+XGBoost,12,reserves_usd_bn,27.4928,1.0871
+XGBoost,12,reserves_usd_bn,28.3495,1.0871
+XGBoost,12,reserves_usd_bn,29.2061,1.0871
+XGBoost,12,reserves_usd_bn,30.0628,1.0871
+XGBoost,12,reserves_usd_bn,30.9195,1.0871
+XGBoost,12,reserves_usd_bn,31.7762,1.0871
+XGBoost,12,reserves_usd_bn,32.6329,1.0871
+XGBoost,12,reserves_usd_bn,33.4896,1.0871
+XGBoost,12,reserves_usd_bn,34.3463,1.0871
+XGBoost,12,reserves_usd_bn,35.203,1.0871
+XGBoost,12,reserves_usd_bn,36.0597,1.0871
+XGBoost,12,reserves_usd_bn,36.9163,1.0871
+XGBoost,12,reserves_usd_bn,37.773,1.1516
+XGBoost,12,reserves_usd_bn,38.6297,1.1516
+XGBoost,12,reserves_usd_bn,39.4864,1.1516
+XGBoost,12,reserves_usd_bn,40.3431,1.1516
+XGBoost,12,reserves_usd_bn,41.1998,1.1516
+XGBoost,12,reserves_usd_bn,42.0565,1.1516
+XGBoost,12,reserves_usd_bn,42.9132,1.1516
+XGBoost,12,reserves_usd_bn,43.7698,1.1516
+XGBoost,12,reserves_usd_bn,44.6265,1.1516
+XGBoost,12,reserves_usd_bn,45.4832,1.1516
+XGBoost,12,reserves_usd_bn,46.3399,1.1516
+XGBoost,12,reserves_usd_bn,47.1966,1.1516
+Random Forest,12,inf_lag0,8.0,1.2007
+Random Forest,12,inf_lag0,8.4424,1.2007
+Random Forest,12,inf_lag0,8.8848,1.2061
+Random Forest,12,inf_lag0,9.3272,1.2061
+Random Forest,12,inf_lag0,9.7697,1.2061
+Random Forest,12,inf_lag0,10.2121,1.2061
+Random Forest,12,inf_lag0,10.6545,1.2061
+Random Forest,12,inf_lag0,11.0969,1.2061
+Random Forest,12,inf_lag0,11.5393,1.2043
+Random Forest,12,inf_lag0,11.9818,1.181
+Random Forest,12,inf_lag0,12.4242,1.164
+Random Forest,12,inf_lag0,12.8666,1.1521
+Random Forest,12,inf_lag0,13.309,1.1487
+Random Forest,12,inf_lag0,13.7514,1.1451
+Random Forest,12,inf_lag0,14.1938,1.1451
+Random Forest,12,inf_lag0,14.6363,1.1451
+Random Forest,12,inf_lag0,15.0787,1.1414
+Random Forest,12,inf_lag0,15.5211,1.1414
+Random Forest,12,inf_lag0,15.9635,1.1334
+Random Forest,12,inf_lag0,16.4059,1.1243
+Random Forest,12,inf_lag0,16.8483,1.1243
+Random Forest,12,inf_lag0,17.2908,1.1185
+Random Forest,12,inf_lag0,17.7332,1.1197
+Random Forest,12,inf_lag0,18.1756,1.1197
+Random Forest,12,inf_lag0,18.618,1.127
+Random Forest,12,inf_mom_diff1,-0.8615,1.1374
+Random Forest,12,inf_mom_diff1,-0.7878,1.1374
+Random Forest,12,inf_mom_diff1,-0.7141,1.1374
+Random Forest,12,inf_mom_diff1,-0.6404,1.1374
+Random Forest,12,inf_mom_diff1,-0.5667,1.1374
+Random Forest,12,inf_mom_diff1,-0.493,1.1374
+Random Forest,12,inf_mom_diff1,-0.4192,1.1374
+Random Forest,12,inf_mom_diff1,-0.3455,1.1374
+Random Forest,12,inf_mom_diff1,-0.2718,1.1374
+Random Forest,12,inf_mom_diff1,-0.1981,1.1374
+Random Forest,12,inf_mom_diff1,-0.1244,1.1441
+Random Forest,12,inf_mom_diff1,-0.0507,1.1457
+Random Forest,12,inf_mom_diff1,0.023,1.1784
+Random Forest,12,inf_mom_diff1,0.0967,1.1906
+Random Forest,12,inf_mom_diff1,0.1704,1.1906
+Random Forest,12,inf_mom_diff1,0.2441,1.1895
+Random Forest,12,inf_mom_diff1,0.3178,1.193
+Random Forest,12,inf_mom_diff1,0.3915,1.193
+Random Forest,12,inf_mom_diff1,0.4653,1.1871
+Random Forest,12,inf_mom_diff1,0.539,1.1871
+Random Forest,12,inf_mom_diff1,0.6127,1.1871
+Random Forest,12,inf_mom_diff1,0.6864,1.1888
+Random Forest,12,inf_mom_diff1,0.7601,1.1888
+Random Forest,12,inf_mom_diff1,0.8338,1.1931
+Random Forest,12,inf_mom_diff1,0.9075,1.1931
+Random Forest,12,fx_yoy_pct,-0.0942,1.0623
+Random Forest,12,fx_yoy_pct,2.2047,1.0975
+Random Forest,12,fx_yoy_pct,4.5036,1.2192
+Random Forest,12,fx_yoy_pct,6.8024,1.3713
+Random Forest,12,fx_yoy_pct,9.1013,1.3796
+Random Forest,12,fx_yoy_pct,11.4001,1.3803
+Random Forest,12,fx_yoy_pct,13.699,1.3788
+Random Forest,12,fx_yoy_pct,15.9978,1.3788
+Random Forest,12,fx_yoy_pct,18.2967,1.3811
+Random Forest,12,fx_yoy_pct,20.5956,1.3811
+Random Forest,12,fx_yoy_pct,22.8944,1.3748
+Random Forest,12,fx_yoy_pct,25.1933,1.3674
+Random Forest,12,fx_yoy_pct,27.4921,1.3614
+Random Forest,12,fx_yoy_pct,29.791,1.2335
+Random Forest,12,fx_yoy_pct,32.0898,1.2335
+Random Forest,12,fx_yoy_pct,34.3887,1.2335
+Random Forest,12,fx_yoy_pct,36.6876,1.2335
+Random Forest,12,fx_yoy_pct,38.9864,1.219
+Random Forest,12,fx_yoy_pct,41.2853,1.219
+Random Forest,12,fx_yoy_pct,43.5841,1.2196
+Random Forest,12,fx_yoy_pct,45.883,1.2196
+Random Forest,12,fx_yoy_pct,48.1818,1.2196
+Random Forest,12,fx_yoy_pct,50.4807,1.2196
+Random Forest,12,fx_yoy_pct,52.7796,1.2196
+Random Forest,12,fx_yoy_pct,55.0784,1.2196
+Random Forest,12,fx_mom_pct,-0.1639,1.1003
+Random Forest,12,fx_mom_pct,0.0635,1.1761
+Random Forest,12,fx_mom_pct,0.2908,1.2117
+Random Forest,12,fx_mom_pct,0.5181,1.247
+Random Forest,12,fx_mom_pct,0.7455,1.247
+Random Forest,12,fx_mom_pct,0.9728,1.247
+Random Forest,12,fx_mom_pct,1.2001,1.247
+Random Forest,12,fx_mom_pct,1.4275,1.247
+Random Forest,12,fx_mom_pct,1.6548,1.2434
+Random Forest,12,fx_mom_pct,1.8821,1.2434
+Random Forest,12,fx_mom_pct,2.1095,1.2434
+Random Forest,12,fx_mom_pct,2.3368,1.2434
+Random Forest,12,fx_mom_pct,2.5642,1.2434
+Random Forest,12,fx_mom_pct,2.7915,1.2366
+Random Forest,12,fx_mom_pct,3.0188,1.2366
+Random Forest,12,fx_mom_pct,3.2462,1.2366
+Random Forest,12,fx_mom_pct,3.4735,1.2366
+Random Forest,12,fx_mom_pct,3.7008,1.2366
+Random Forest,12,fx_mom_pct,3.9282,1.2366
+Random Forest,12,fx_mom_pct,4.1555,1.2366
+Random Forest,12,fx_mom_pct,4.3828,1.2366
+Random Forest,12,fx_mom_pct,4.6102,1.2366
+Random Forest,12,fx_mom_pct,4.8375,1.2366
+Random Forest,12,fx_mom_pct,5.0648,1.2366
+Random Forest,12,fx_mom_pct,5.2922,1.2366
+Random Forest,12,m2_yoy_pct,-0.3507,1.1493
+Random Forest,12,m2_yoy_pct,0.7809,1.1493
+Random Forest,12,m2_yoy_pct,1.9125,1.1493
+Random Forest,12,m2_yoy_pct,3.0441,1.1493
+Random Forest,12,m2_yoy_pct,4.1757,1.1493
+Random Forest,12,m2_yoy_pct,5.3072,1.1493
+Random Forest,12,m2_yoy_pct,6.4388,1.164
+Random Forest,12,m2_yoy_pct,7.5704,1.1601
+Random Forest,12,m2_yoy_pct,8.702,1.1623
+Random Forest,12,m2_yoy_pct,9.8336,1.1496
+Random Forest,12,m2_yoy_pct,10.9652,1.1469
+Random Forest,12,m2_yoy_pct,12.0968,1.1713
+Random Forest,12,m2_yoy_pct,13.2284,1.1754
+Random Forest,12,m2_yoy_pct,14.36,1.1754
+Random Forest,12,m2_yoy_pct,15.4916,1.1866
+Random Forest,12,m2_yoy_pct,16.6232,1.1899
+Random Forest,12,m2_yoy_pct,17.7548,1.1874
+Random Forest,12,m2_yoy_pct,18.8863,1.1818
+Random Forest,12,m2_yoy_pct,20.0179,1.1836
+Random Forest,12,m2_yoy_pct,21.1495,1.1836
+Random Forest,12,m2_yoy_pct,22.2811,1.181
+Random Forest,12,m2_yoy_pct,23.4127,1.181
+Random Forest,12,m2_yoy_pct,24.5443,1.181
+Random Forest,12,m2_yoy_pct,25.6759,1.181
+Random Forest,12,m2_yoy_pct,26.8075,1.181
+Random Forest,12,mpr_pct,11.425,1.2169
+Random Forest,12,mpr_pct,11.5323,1.2169
+Random Forest,12,mpr_pct,11.6396,1.2169
+Random Forest,12,mpr_pct,11.7469,1.2169
+Random Forest,12,mpr_pct,11.8542,1.1807
+Random Forest,12,mpr_pct,11.9615,1.1807
+Random Forest,12,mpr_pct,12.0688,1.1807
+Random Forest,12,mpr_pct,12.176,1.1807
+Random Forest,12,mpr_pct,12.2833,1.1885
+Random Forest,12,mpr_pct,12.3906,1.1885
+Random Forest,12,mpr_pct,12.4979,1.1885
+Random Forest,12,mpr_pct,12.6052,1.2019
+Random Forest,12,mpr_pct,12.7125,1.2019
+Random Forest,12,mpr_pct,12.8198,1.2019
+Random Forest,12,mpr_pct,12.9271,1.2019
+Random Forest,12,mpr_pct,13.0344,1.2019
+Random Forest,12,mpr_pct,13.1417,1.2019
+Random Forest,12,mpr_pct,13.249,1.2019
+Random Forest,12,mpr_pct,13.3562,1.2019
+Random Forest,12,mpr_pct,13.4635,1.2019
+Random Forest,12,mpr_pct,13.5708,1.1962
+Random Forest,12,mpr_pct,13.6781,1.1962
+Random Forest,12,mpr_pct,13.7854,1.1072
+Random Forest,12,mpr_pct,13.8927,1.1072
+Random Forest,12,mpr_pct,14.0,1.1072
+Random Forest,12,real_mpr_proxy,-5.6685,1.1952
+Random Forest,12,real_mpr_proxy,-5.2567,1.1952
+Random Forest,12,real_mpr_proxy,-4.8449,1.1978
+Random Forest,12,real_mpr_proxy,-4.4331,1.1845
+Random Forest,12,real_mpr_proxy,-4.0212,1.1757
+Random Forest,12,real_mpr_proxy,-3.6094,1.1081
+Random Forest,12,real_mpr_proxy,-3.1976,1.091
+Random Forest,12,real_mpr_proxy,-2.7858,1.091
+Random Forest,12,real_mpr_proxy,-2.374,1.091
+Random Forest,12,real_mpr_proxy,-1.9622,1.0948
+Random Forest,12,real_mpr_proxy,-1.5504,1.0948
+Random Forest,12,real_mpr_proxy,-1.1386,1.0967
+Random Forest,12,real_mpr_proxy,-0.7267,1.1027
+Random Forest,12,real_mpr_proxy,-0.3149,1.1114
+Random Forest,12,real_mpr_proxy,0.0969,1.1174
+Random Forest,12,real_mpr_proxy,0.5087,1.1261
+Random Forest,12,real_mpr_proxy,0.9205,1.1728
+Random Forest,12,real_mpr_proxy,1.3323,1.2149
+Random Forest,12,real_mpr_proxy,1.7441,1.2167
+Random Forest,12,real_mpr_proxy,2.1559,1.2123
+Random Forest,12,real_mpr_proxy,2.5678,1.1964
+Random Forest,12,real_mpr_proxy,2.9796,1.1964
+Random Forest,12,real_mpr_proxy,3.3914,1.196
+Random Forest,12,real_mpr_proxy,3.8032,1.196
+Random Forest,12,real_mpr_proxy,4.215,1.196
+Random Forest,12,oil_yoy_pct,-48.0303,1.6711
+Random Forest,12,oil_yoy_pct,-42.5992,1.667
+Random Forest,12,oil_yoy_pct,-37.1682,1.6457
+Random Forest,12,oil_yoy_pct,-31.7371,1.1651
+Random Forest,12,oil_yoy_pct,-26.3061,1.0858
+Random Forest,12,oil_yoy_pct,-20.875,1.0523
+Random Forest,12,oil_yoy_pct,-15.4439,1.0485
+Random Forest,12,oil_yoy_pct,-10.0129,1.0443
+Random Forest,12,oil_yoy_pct,-4.5818,1.0391
+Random Forest,12,oil_yoy_pct,0.8492,1.0319
+Random Forest,12,oil_yoy_pct,6.2803,1.0319
+Random Forest,12,oil_yoy_pct,11.7113,1.0565
+Random Forest,12,oil_yoy_pct,17.1424,1.0565
+Random Forest,12,oil_yoy_pct,22.5734,1.0607
+Random Forest,12,oil_yoy_pct,28.0045,1.0626
+Random Forest,12,oil_yoy_pct,33.4355,1.0644
+Random Forest,12,oil_yoy_pct,38.8666,1.0665
+Random Forest,12,oil_yoy_pct,44.2976,1.0732
+Random Forest,12,oil_yoy_pct,49.7287,1.0831
+Random Forest,12,oil_yoy_pct,55.1597,1.0831
+Random Forest,12,oil_yoy_pct,60.5908,1.0918
+Random Forest,12,oil_yoy_pct,66.0218,1.0918
+Random Forest,12,oil_yoy_pct,71.4529,1.0918
+Random Forest,12,oil_yoy_pct,76.8839,1.0918
+Random Forest,12,oil_yoy_pct,82.315,1.0918
+Random Forest,12,reserves_usd_bn,26.6361,1.1556
+Random Forest,12,reserves_usd_bn,27.4928,1.1556
+Random Forest,12,reserves_usd_bn,28.3495,1.1556
+Random Forest,12,reserves_usd_bn,29.2061,1.1556
+Random Forest,12,reserves_usd_bn,30.0628,1.1556
+Random Forest,12,reserves_usd_bn,30.9195,1.1476
+Random Forest,12,reserves_usd_bn,31.7762,1.1476
+Random Forest,12,reserves_usd_bn,32.6329,1.1367
+Random Forest,12,reserves_usd_bn,33.4896,1.1416
+Random Forest,12,reserves_usd_bn,34.3463,1.1416
+Random Forest,12,reserves_usd_bn,35.203,1.148
+Random Forest,12,reserves_usd_bn,36.0597,1.1681
+Random Forest,12,reserves_usd_bn,36.9163,1.1852
+Random Forest,12,reserves_usd_bn,37.773,1.1986
+Random Forest,12,reserves_usd_bn,38.6297,1.2253
+Random Forest,12,reserves_usd_bn,39.4864,1.2243
+Random Forest,12,reserves_usd_bn,40.3431,1.225
+Random Forest,12,reserves_usd_bn,41.1998,1.2251
+Random Forest,12,reserves_usd_bn,42.0565,1.2062
+Random Forest,12,reserves_usd_bn,42.9132,1.183
+Random Forest,12,reserves_usd_bn,43.7698,1.1779
+Random Forest,12,reserves_usd_bn,44.6265,1.1779
+Random Forest,12,reserves_usd_bn,45.4832,1.1769
+Random Forest,12,reserves_usd_bn,46.3399,1.1769
+Random Forest,12,reserves_usd_bn,47.1966,1.1769

@@ -1,0 +1,36 @@
+# R / RStudio / renv
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+renv/staging/
+
+# Shiny / Deployment secrets
+rsconnect/
+.env
+*.secret
+*.key
+
+# Python virtual environment & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+~$*
+data/raw/nbs_pms/unpacked_*/

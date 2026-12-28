@@ -1,0 +1,7 @@
+Feature_Set,Model,Horizon,N_Eval,MAE,RMSE,MASE,sMAPE,MAPE,ME
+Macro Only (Food Excluded),XGBoost,1,12,0.3612,0.449,0.1204,1.56,1.55,0.1652
+Macro + Lagged Food Inflation,XGBoost,1,12,0.3604,0.4378,0.1201,1.58,1.57,0.1665
+Macro Only (Food Excluded),XGBoost,3,12,1.5431,1.9362,0.5141,6.47,6.31,0.7355
+Macro + Lagged Food Inflation,XGBoost,3,12,1.5257,1.9315,0.5083,6.31,6.19,0.6032
+Macro Only (Food Excluded),XGBoost,6,11,3.1406,3.6201,1.0464,14.31,13.45,2.0573
+Macro + Lagged Food Inflation,XGBoost,6,11,3.2053,3.7893,1.068,14.53,13.55,2.2904

@@ -1,0 +1,5 @@
+Scenario,FX_Change_Pct,PMS_Change_Pct,Oil_Change_Pct,MPR_Change_pp,Horizon_End_Forecast
+Baseline (Auxiliary Macro Path),0,0,0,0,15.18
+"Adverse (FX +25%, PMS +30%, Oil -15%, MPR +2pp)",25,30,-15,2,16.94
+"Favourable (FX -10%, PMS -15%, Oil +15%, MPR -2pp)",-10,-15,15,-2,13.92
+Custom User Scenario,0,0,0,0,15.18

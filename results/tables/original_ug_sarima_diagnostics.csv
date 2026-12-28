@@ -1,0 +1,6 @@
+Test,Statistic,P_Value,Interpretation
+Ljung-Box Autocorrelation (lag 12),8.394,0.1358,No remaining autocorrelation (Pass)
+Ljung-Box Autocorrelation (lag 24),18.558,0.3545,No remaining autocorrelation (Pass)
+ARCH-LM / Squared Residual Portmanteau (lag 12),3.641,0.9891,Homoskedastic residuals (Pass)
+Shapiro-Wilk Normality,0.9261,0,Non-normal / heavy-tailed shocks
+Jarque-Bera Normality,96.813,0,Excess skewness/kurtosis detected

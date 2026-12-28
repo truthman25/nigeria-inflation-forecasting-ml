@@ -1,0 +1,17 @@
+Model,Horizon,N_Test,MAE,RMSE,sMAPE
+Random Forest (Python),1,12,0.6083,0.7464,1.85
+XGBoost (Python),1,12,0.6485,0.7872,2.0
+SVR (Python),1,12,0.653,0.8506,2.01
+Elastic Net (Python),1,12,0.7427,0.9093,2.3
+Random Forest (Python),3,12,1.5249,1.8071,4.64
+SVR (Python),3,12,1.8274,2.0815,5.67
+XGBoost (Python),3,12,1.9104,2.1331,5.91
+Elastic Net (Python),3,12,1.9772,2.2596,6.19
+Random Forest (Python),6,12,2.0916,2.4356,6.57
+XGBoost (Python),6,12,2.3808,3.1025,7.6
+Elastic Net (Python),6,12,2.8925,3.682,9.5
+SVR (Python),6,12,3.0056,3.7188,9.85
+SVR (Python),12,12,5.864,6.225,19.45
+XGBoost (Python),12,12,6.2302,6.5196,20.95
+Random Forest (Python),12,12,6.6966,6.9153,22.61
+Elastic Net (Python),12,12,7.509,7.8444,25.88

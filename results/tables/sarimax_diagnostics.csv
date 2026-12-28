@@ -1,0 +1,6 @@
+Test,Statistic,P_Value,Interpretation
+Ljung-Box Autocorrelation (lag 12),17.362,6e-4,Residual autocorrelation detected
+Ljung-Box Autocorrelation (lag 24),34.858,0.0026,Residual autocorrelation detected
+ARCH-LM / Squared Residual Portmanteau (lag 12),54.163,0,ARCH / volatility clustering present
+Shapiro-Wilk Normality,0.9502,0,Non-normal / heavy-tailed shocks
+Jarque-Bera Normality,46.096,0,Excess skewness/kurtosis detected

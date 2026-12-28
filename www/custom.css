@@ -1,0 +1,271 @@
+/* ============================================================================
+   Nigeria Inflation Intelligence and Forecasting Platform (v2.0)
+   Academic-Editorial Design System — Clean, Responsive, Publication-Grade
+   ============================================================================ */
+
+:root {
+  --ni-primary: #0F766E;
+  --ni-primary-dark: #115E59;
+  --ni-primary-soft: #F0FDFA;
+  --ni-navy: #0F172A;
+  --ni-slate: #475569;
+  --ni-muted: #64748B;
+  --ni-amber: #B45309;
+  --ni-amber-bg: #FFFBEB;
+  --ni-amber-border: #F59E0B;
+  --ni-blue: #1D4ED8;
+  --ni-danger: #DC2626;
+  --ni-surface: #FFFFFF;
+  --ni-canvas: #F8FAFC;
+  --ni-border: #E2E8F0;
+}
+
+body {
+  background-color: var(--ni-canvas);
+  color: #1E293B;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  line-height: 1.55;
+}
+
+/* Navbar */
+.navbar {
+  background-color: var(--ni-navy) !important;
+  border-bottom: 2px solid var(--ni-primary);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #FFFFFF !important;
+  font-size: 0.96rem;
+  white-space: nowrap;
+  margin-right: 0.55rem;
+}
+
+.navbar .nav-link {
+  color: rgba(241, 245, 249, 0.88) !important;
+  border-radius: 6px;
+  font-size: 0.80rem;
+  font-weight: 500;
+  padding: 0.38rem 0.46rem !important;
+  margin: 0 0.04rem;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus {
+  color: #FFFFFF !important;
+  background-color: rgba(255, 255, 255, 0.10);
+}
+
+.navbar .nav-link.active,
+.navbar .nav-item.show > .nav-link {
+  color: #FFFFFF !important;
+  background-color: var(--ni-primary) !important;
+  font-weight: 600;
+}
+
+/* Hero Banner */
+.research-hero {
+  background: linear-gradient(135deg, #0F172A 0%, #134E4A 65%, #0F766E 100%);
+  color: #F8FAFC;
+  border-radius: 12px;
+  padding: 1.85rem 2.1rem;
+  margin-bottom: 1.35rem;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.12);
+}
+
+.research-hero h1 {
+  font-size: 1.65rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 0.55rem;
+  color: #FFFFFF;
+}
+
+.research-hero p {
+  color: #CBD5E1;
+  font-size: 0.95rem;
+  margin-bottom: 0.65rem;
+  max-width: 960px;
+}
+
+/* Badges */
+.badge-pill-teal {
+  display: inline-block;
+  background-color: #CCFBF1;
+  color: #115E59;
+  border: 1px solid #5EEAD4;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.2rem 0.62rem;
+  border-radius: 999px;
+}
+
+.badge-pill-amber {
+  display: inline-block;
+  background-color: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FCD34D;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.2rem 0.62rem;
+  border-radius: 999px;
+}
+
+.badge-pill-blue {
+  display: inline-block;
+  background-color: #DBEAFE;
+  color: #1E40AF;
+  border: 1px solid #93C5FD;
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.2rem 0.62rem;
+  border-radius: 999px;
+}
+
+/* Section Headers */
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid var(--ni-border);
+}
+
+.section-header h2 {
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: var(--ni-navy);
+  margin: 0;
+}
+
+/* Callout & Disclaimer Boxes */
+.callout-box {
+  border-left: 4px solid var(--ni-primary);
+  background-color: var(--ni-primary-soft);
+  border-radius: 0 8px 8px 0;
+  padding: 0.85rem 1.1rem;
+  margin-bottom: 1.05rem;
+  font-size: 0.91rem;
+}
+
+.disclaimer-banner {
+  border-left: 4px solid var(--ni-amber-border);
+  background-color: var(--ni-amber-bg);
+  border-radius: 0 8px 8px 0;
+  padding: 0.85rem 1.1rem;
+  margin-bottom: 1.05rem;
+  font-size: 0.91rem;
+  color: #78350F;
+}
+
+/* Cards & Value Boxes */
+.card {
+  border: 1px solid var(--ni-border);
+  border-radius: 10px;
+  background-color: var(--ni-surface);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  margin-bottom: 1rem;
+}
+
+.card-header {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid var(--ni-border);
+  font-weight: 600;
+  color: var(--ni-navy);
+  padding: 0.78rem 1.05rem;
+  font-size: 0.95rem;
+}
+
+.bslib-value-box {
+  border: 1px solid var(--ni-border) !important;
+  border-radius: 10px !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.bslib-value-box .value-box-title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+.bslib-value-box .value-box-value {
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #FFFFFF !important;
+}
+
+.bslib-value-box p,
+.bslib-value-box .value-box-area {
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+/* Citation & Formula Blocks */
+.equation-block {
+  background-color: #F8FAFC;
+  border: 1px solid var(--ni-border);
+  border-radius: 8px;
+  padding: 0.85rem 1.05rem;
+  font-family: "JetBrains Mono", "Consolas", monospace;
+  font-size: 0.86rem;
+  color: var(--ni-navy);
+  margin: 0.65rem 0;
+  overflow-x: auto;
+}
+
+.citation-block {
+  background-color: #F8FAFC;
+  border: 1px solid var(--ni-border);
+  border-radius: 8px;
+  padding: 0.95rem 1.1rem;
+  font-family: "JetBrains Mono", "Consolas", monospace;
+  font-size: 0.82rem;
+  white-space: pre-wrap;
+  color: #1E293B;
+}
+
+/* DataTables */
+.dataTables_wrapper {
+  font-size: 0.88rem;
+}
+
+table.dataTable thead th {
+  background-color: #F8FAFC;
+  color: var(--ni-navy);
+  font-weight: 600;
+  border-bottom: 2px solid var(--ni-border) !important;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .research-hero {
+    padding: 1.25rem 1.2rem;
+  }
+  .research-hero h1 {
+    font-size: 1.3rem;
+  }
+  .section-header h2 {
+    font-size: 1.18rem;
+  }
+  .bslib-value-box .value-box-value {
+    font-size: 1.35rem;
+  }
+}
+
+/* Footer */
+.app-footer {
+  margin-top: 2rem;
+  padding: 1.15rem 0;
+  border-top: 1px solid var(--ni-border);
+  color: var(--ni-muted);
+  font-size: 0.83rem;
+  text-align: center;
+}

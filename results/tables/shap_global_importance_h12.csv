@@ -1,0 +1,145 @@
+Model,Horizon,Feature,Mean_Abs_SHAP,Mean_Signed_SHAP
+Elastic Net,12,inf_lag0,0.0,0.0
+Elastic Net,12,inf_lag1,0.0,0.0
+Elastic Net,12,inf_lag2,0.0,0.0
+Elastic Net,12,inf_lag3,0.0,0.0
+Elastic Net,12,inf_lag6,0.0,0.0
+Elastic Net,12,inf_lag12,0.0,0.0
+Elastic Net,12,inf_mom_diff1,0.0,0.0
+Elastic Net,12,inf_mom_diff3,0.0,0.0
+Elastic Net,12,inf_yoy_diff12,0.0,0.0
+Elastic Net,12,inf_accel,0.0,0.0
+Elastic Net,12,inf_roll_mean_3,0.0,0.0
+Elastic Net,12,inf_roll_mean_6,0.0,0.0
+Elastic Net,12,inf_roll_mean_12,0.0,0.0
+Elastic Net,12,inf_roll_sd_3,0.0,0.0
+Elastic Net,12,inf_roll_sd_6,0.0,0.0
+Elastic Net,12,inf_roll_sd_12,0.0,0.0
+Elastic Net,12,inf_dev_from_12m,0.0,0.0
+Elastic Net,12,fx_mom_pct,0.0,0.0
+Elastic Net,12,fx_mom_lag1,0.0,0.0
+Elastic Net,12,fx_mom_lag3,0.0,0.0
+Elastic Net,12,fx_yoy_pct,0.0,0.0
+Elastic Net,12,fx_yoy_lag3,0.0,0.0
+Elastic Net,12,fx_roll_mean_3m_mom,0.0,0.0
+Elastic Net,12,fx_roll_sd_6m_mom,0.0,0.0
+Elastic Net,12,m2_mom_pct,0.0,0.0
+Elastic Net,12,m2_yoy_pct,0.0,0.0
+Elastic Net,12,m2_yoy_lag3,0.0,0.0
+Elastic Net,12,m2_yoy_lag6,0.0,0.0
+Elastic Net,12,m2_roll_mean_6m_yoy,0.0,0.0
+Elastic Net,12,mpr_pct,0.0,0.0
+Elastic Net,12,mpr_mom_pp,0.0,0.0
+Elastic Net,12,mpr_change_3m_pp,0.0,0.0
+Elastic Net,12,mpr_yoy_pp,0.0,0.0
+Elastic Net,12,real_mpr_proxy,0.0,0.0
+Elastic Net,12,tbill_rate_pct,0.0,0.0
+Elastic Net,12,oil_mom_pct,0.0,0.0
+Elastic Net,12,oil_yoy_pct,0.0,0.0
+Elastic Net,12,oil_yoy_lag3,0.0,0.0
+Elastic Net,12,oil_roll_sd_6m_mom,0.0,0.0
+Elastic Net,12,reserves_usd_bn,0.0,0.0
+Elastic Net,12,reserves_mom_pct,0.0,0.0
+Elastic Net,12,reserves_yoy_pct,0.0,0.0
+Elastic Net,12,reserves_yoy_lag3,0.0,0.0
+Elastic Net,12,month_sin,0.0,0.0
+Elastic Net,12,month_cos,0.0,0.0
+Elastic Net,12,fx_x_m2_pressure,0.0,0.0
+Elastic Net,12,fx_x_oil_terms,0.0,0.0
+Elastic Net,12,mpr_x_m2_stance,0.0,0.0
+Random Forest,12,tbill_rate_pct,0.60275,0.60275
+Random Forest,12,oil_yoy_lag3,0.18067,0.00454
+Random Forest,12,oil_roll_sd_6m_mom,0.18051,0.04077
+Random Forest,12,reserves_mom_pct,0.13938,0.07623
+Random Forest,12,fx_yoy_pct,0.13877,0.10764
+Random Forest,12,fx_yoy_lag3,0.13216,0.03847
+Random Forest,12,inf_roll_mean_12,0.11169,0.08423
+Random Forest,12,reserves_yoy_pct,0.10023,0.04312
+Random Forest,12,inf_roll_sd_12,0.09991,-0.09905
+Random Forest,12,oil_yoy_pct,0.09558,-0.04361
+Random Forest,12,m2_roll_mean_6m_yoy,0.08782,0.08782
+Random Forest,12,fx_x_m2_pressure,0.0842,0.07857
+Random Forest,12,fx_x_oil_terms,0.07839,0.04203
+Random Forest,12,fx_roll_sd_6m_mom,0.07335,0.06619
+Random Forest,12,fx_roll_mean_3m_mom,0.07164,0.05188
+Random Forest,12,fx_mom_pct,0.06219,0.03189
+Random Forest,12,reserves_usd_bn,0.06111,0.01287
+Random Forest,12,mpr_pct,0.05785,-0.00572
+Random Forest,12,oil_mom_pct,0.05435,0.00832
+Random Forest,12,real_mpr_proxy,0.04718,0.04718
+Random Forest,12,inf_roll_sd_6,0.04399,-0.02512
+Random Forest,12,fx_mom_lag3,0.03848,0.01129
+Random Forest,12,mpr_change_3m_pp,0.03493,0.01472
+Random Forest,12,mpr_x_m2_stance,0.03365,0.03365
+Random Forest,12,inf_roll_sd_3,0.03329,-0.00959
+Random Forest,12,inf_mom_diff1,0.03052,0.0182
+Random Forest,12,inf_lag12,0.03005,-0.01625
+Random Forest,12,inf_mom_diff3,0.02975,0.01824
+Random Forest,12,inf_lag1,0.02953,-0.02953
+Random Forest,12,inf_lag0,0.02657,-0.02657
+Random Forest,12,inf_lag3,0.02365,-0.02365
+Random Forest,12,m2_yoy_lag3,0.02275,0.0187
+Random Forest,12,m2_yoy_pct,0.02246,0.02246
+Random Forest,12,m2_mom_pct,0.02199,0.00421
+Random Forest,12,inf_roll_mean_3,0.0214,-0.0214
+Random Forest,12,inf_yoy_diff12,0.02116,0.00537
+Random Forest,12,m2_yoy_lag6,0.01988,0.01656
+Random Forest,12,inf_roll_mean_6,0.01879,-0.01879
+Random Forest,12,inf_dev_from_12m,0.0184,0.01025
+Random Forest,12,inf_lag6,0.01826,0.01108
+Random Forest,12,fx_mom_lag1,0.01826,0.0078
+Random Forest,12,reserves_yoy_lag3,0.01758,-0.00828
+Random Forest,12,inf_accel,0.01578,0.00133
+Random Forest,12,inf_lag2,0.0138,-0.01205
+Random Forest,12,mpr_yoy_pp,0.00781,0.00326
+Random Forest,12,month_cos,0.0066,0.00022
+Random Forest,12,mpr_mom_pp,0.00245,0.0005
+Random Forest,12,month_sin,0.00164,0.0001
+XGBoost,12,tbill_rate_pct,1.40019,1.40019
+XGBoost,12,oil_yoy_lag3,0.30984,0.16964
+XGBoost,12,oil_roll_sd_6m_mom,0.26187,0.05113
+XGBoost,12,oil_yoy_pct,0.22295,-0.08354
+XGBoost,12,fx_yoy_pct,0.13626,0.13626
+XGBoost,12,m2_roll_mean_6m_yoy,0.09644,-0.08404
+XGBoost,12,real_mpr_proxy,0.07705,-0.07705
+XGBoost,12,fx_yoy_lag3,0.07377,0.04864
+XGBoost,12,reserves_yoy_pct,0.06664,0.02057
+XGBoost,12,m2_yoy_pct,0.05643,-0.05236
+XGBoost,12,inf_yoy_diff12,0.05048,0.04888
+XGBoost,12,inf_roll_sd_12,0.04752,-0.04699
+XGBoost,12,mpr_change_3m_pp,0.04481,0.01921
+XGBoost,12,inf_roll_sd_6,0.04004,-0.01355
+XGBoost,12,inf_roll_mean_12,0.0321,0.02852
+XGBoost,12,inf_lag0,0.0305,-0.0305
+XGBoost,12,reserves_usd_bn,0.03036,-0.00757
+XGBoost,12,m2_yoy_lag3,0.02633,-0.0119
+XGBoost,12,fx_roll_mean_3m_mom,0.02538,0.01787
+XGBoost,12,fx_mom_pct,0.02235,0.01318
+XGBoost,12,fx_x_oil_terms,0.01299,-0.00094
+XGBoost,12,inf_lag3,0.01278,-0.01278
+XGBoost,12,reserves_yoy_lag3,0.01234,0.01234
+XGBoost,12,fx_x_m2_pressure,0.0099,-0.00373
+XGBoost,12,inf_roll_mean_3,0.00989,-0.00989
+XGBoost,12,inf_lag2,0.00428,-0.00428
+XGBoost,12,fx_mom_lag1,0.0015,0.0006
+XGBoost,12,inf_lag1,0.0,0.0
+XGBoost,12,inf_lag6,0.0,0.0
+XGBoost,12,inf_lag12,0.0,0.0
+XGBoost,12,inf_mom_diff1,0.0,0.0
+XGBoost,12,inf_mom_diff3,0.0,0.0
+XGBoost,12,inf_accel,0.0,0.0
+XGBoost,12,inf_roll_mean_6,0.0,0.0
+XGBoost,12,inf_roll_sd_3,0.0,0.0
+XGBoost,12,inf_dev_from_12m,0.0,0.0
+XGBoost,12,fx_mom_lag3,0.0,0.0
+XGBoost,12,fx_roll_sd_6m_mom,0.0,0.0
+XGBoost,12,m2_mom_pct,0.0,0.0
+XGBoost,12,m2_yoy_lag6,0.0,0.0
+XGBoost,12,mpr_pct,0.0,0.0
+XGBoost,12,mpr_mom_pp,0.0,0.0
+XGBoost,12,mpr_yoy_pp,0.0,0.0
+XGBoost,12,oil_mom_pct,0.0,0.0
+XGBoost,12,reserves_mom_pct,0.0,0.0
+XGBoost,12,month_sin,0.0,0.0
+XGBoost,12,month_cos,0.0,0.0
+XGBoost,12,mpr_x_m2_stance,0.0,0.0

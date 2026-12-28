@@ -1,0 +1,5 @@
+Cause_Variable,Target_System,F_Stat,P_Value,Significant_5pct
+log_fx_ngn_usd,Joint system incl. headline_inflation,1.504,0.1991,FALSE
+log_m2_ngn_bn,Joint system incl. headline_inflation,10.41,0,TRUE
+mpr_pct,Joint system incl. headline_inflation,0.82,0.5124,FALSE
+log_bonny_light_usd,Joint system incl. headline_inflation,1.345,0.2515,FALSE

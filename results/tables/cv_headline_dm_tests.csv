@@ -1,0 +1,37 @@
+Model,Benchmark,Horizon,N_Pairs,DM_Statistic,P_Value_TwoSided,P_Value_Better,DM_Conclusion
+Auto-ARIMA,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",1,19,1.701,0.1062,0.9469,No statistically significant difference at 5%
+Auto-SARIMA,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",1,19,1.104,0.284,0.858,No statistically significant difference at 5%
+SARIMAX,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",1,19,0.859,0.4017,0.7992,No statistically significant difference at 5%
+VAR (First Differences),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",1,19,0.534,0.6,0.7,No statistically significant difference at 5%
+VECM (Johansen),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",1,19,1.454,0.1633,0.9184,No statistically significant difference at 5%
+Elastic Net,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",1,19,1.33,0.2002,0.8999,No statistically significant difference at 5%
+Random Forest,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",1,19,0.577,0.571,0.7145,No statistically significant difference at 5%
+XGBoost,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",1,19,0.309,0.761,0.6195,No statistically significant difference at 5%
+SVR (RBF),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",1,19,0.676,0.5077,0.7461,No statistically significant difference at 5%
+Auto-ARIMA,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",3,18,1.653,0.1166,0.9417,No statistically significant difference at 5%
+Auto-SARIMA,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",3,18,0.7,0.4931,0.7534,No statistically significant difference at 5%
+SARIMAX,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",3,18,2.763,0.0133,0.9933,Significantly worse than benchmark (p < 0.05)
+VAR (First Differences),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",3,18,3.62,0.0021,0.9989,Significantly worse than benchmark (p < 0.05)
+VECM (Johansen),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",3,18,1.886,0.0765,0.9617,No statistically significant difference at 5%
+Elastic Net,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",3,18,1.264,0.2234,0.8883,No statistically significant difference at 5%
+Random Forest,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",3,18,0.453,0.6566,0.6717,No statistically significant difference at 5%
+XGBoost,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",3,18,0.855,0.4045,0.7978,No statistically significant difference at 5%
+SVR (RBF),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",3,18,1.468,0.1603,0.9198,No statistically significant difference at 5%
+Auto-ARIMA,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",6,17,1.246,0.2309,0.8846,No statistically significant difference at 5%
+Auto-SARIMA,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",6,17,1.172,0.2584,0.8708,No statistically significant difference at 5%
+SARIMAX,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",6,17,1.591,0.1312,0.9344,No statistically significant difference at 5%
+VAR (First Differences),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",6,17,0.892,0.3854,0.8073,No statistically significant difference at 5%
+VECM (Johansen),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",6,17,1.452,0.1658,0.9171,No statistically significant difference at 5%
+Elastic Net,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",6,17,1.19,0.2513,0.8743,No statistically significant difference at 5%
+Random Forest,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",6,17,0.856,0.4048,0.7976,No statistically significant difference at 5%
+XGBoost,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",6,17,1.078,0.2972,0.8514,No statistically significant difference at 5%
+SVR (RBF),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",6,17,3.593,0.0024,0.9988,Significantly worse than benchmark (p < 0.05)
+Auto-ARIMA,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",12,15,0.059,0.9538,0.5231,No statistically significant difference at 5%
+Auto-SARIMA,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",12,15,2.451,0.028,0.986,Significantly worse than benchmark (p < 0.05)
+SARIMAX,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",12,15,1.016,0.3266,0.8367,No statistically significant difference at 5%
+VAR (First Differences),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",12,15,0.124,0.9034,0.5483,No statistically significant difference at 5%
+VECM (Johansen),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",12,15,0.88,0.3935,0.8032,No statistically significant difference at 5%
+Elastic Net,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",12,15,0.454,0.6568,0.6716,No statistically significant difference at 5%
+Random Forest,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",12,15,0.467,0.6474,0.6763,No statistically significant difference at 5%
+XGBoost,"Benchmark SARIMA(3,2,2)(0,0,2)[12]",12,15,0.521,0.6106,0.6947,No statistically significant difference at 5%
+SVR (RBF),"Benchmark SARIMA(3,2,2)(0,0,2)[12]",12,15,1.196,0.2514,0.8743,No statistically significant difference at 5%

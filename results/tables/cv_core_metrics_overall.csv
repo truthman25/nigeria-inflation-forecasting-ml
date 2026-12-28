@@ -1,0 +1,11 @@
+Model,Model_Family,N_Eval,MAE,RMSE,MASE,sMAPE,MAPE,ME
+VAR (First Differences),Multivariate Econometric,44,1.6828,2.2885,0.5651,9.07,8.39,1.6006
+"Benchmark SARIMA(3,2,2)(0,0,2)[12]",Univariate Time Series,44,1.7411,2.6182,0.5847,9.75,8.81,1.6665
+VECM (Johansen),Multivariate Econometric,44,1.9242,2.6711,0.6462,11.19,10.08,1.8409
+Elastic Net,Regularised Regression,44,1.9637,2.7912,0.6594,10.98,9.89,1.9094
+SVR (RBF),Machine Learning,44,1.9193,2.8398,0.6445,10.84,9.7,1.8049
+Auto-ARIMA,Univariate Time Series,44,2.0427,2.8636,0.686,11.59,10.41,2.0028
+XGBoost,Machine Learning,44,2.4386,3.6872,0.8189,14.63,12.44,2.2746
+Random Forest,Machine Learning,44,2.4529,3.7173,0.8237,14.42,12.31,2.3701
+Auto-SARIMA,Univariate Time Series,44,2.8949,4.23,0.9722,16.34,14.01,2.8698
+SARIMAX,Multivariate Econometric,44,3.3258,4.7448,1.1168,18.67,15.85,3.2977
