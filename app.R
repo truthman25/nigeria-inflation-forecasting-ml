@@ -33,13 +33,11 @@ suppressPackageStartupMessages({
   library(urca)
   library(vars)
   library(strucchange)
-  library(ranger)
-  library(xgboost)
-  library(kernlab)
-  library(glmnet)
 })
 
-# Source modular analytical & visualisation functions
+# Source runtime modular analytical & visualisation functions
+# (ML training modules in R/random_forest.R, R/xgboost_model.R, R/svr_model.R,
+#  and R/elastic_net.R run offline in scripts/04-06; precomputed outputs load below)
 r_modules <- c(
   "data_collection.R",
   "data_cleaning.R",
@@ -50,10 +48,6 @@ r_modules <- c(
   "sarimax_model.R",
   "var_model.R",
   "vecm_model.R",
-  "random_forest.R",
-  "xgboost_model.R",
-  "svr_model.R",
-  "elastic_net.R",
   "model_evaluation.R",
   "forecasting.R",
   "visualisations.R"
